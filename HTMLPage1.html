@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Curso de Windsurf</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background-color: rgba(0,0,0,0.6);
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        .card {
+            background-color: rgba(255,255,255,0.1);
+            margin: 20px auto;
+            padding: 20px;
+            width: 60%;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        button {
+            background-color: #00ffff;
+            color: black;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+            button:hover {
+                background-color: #00aaaa;
+                transform: scale(1.05);
+            }
+
+        footer {
+            background-color: rgba(0,0,0,0.6);
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Curso Profesional de Windsurf</h1>
+    </header>
+
+    <section>
+        <div class="card">
+            <h2>Duración del Curso</h2>
+            <p>📅 3 meses intensivos</p>
+            <p>⏰ 5 horas diarias de entrenamiento práctico y teórico</p>
+        </div>
+
+        <div class="card">
+            <h2>¿Qué aprenderás?</h2>
+            <p>🌊 Técnicas de equilibrio y control de vela</p>
+            <p>💨 Maniobras avanzadas</p>
+            <p>🏄‍♂️ Seguridad y dominio en diferentes condiciones de viento</p>
+        </div>
+
+        <div class="card">
+            <h2>Inscríbete ahora</h2>
+            <p>Vive la experiencia del windsurf con instructores certificados.</p>
+            <button onclick="mensaje()">Más información</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Curso de Windsurf | Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        function mensaje() {
+            alert("Gracias por tu interés en el curso de windsurf 🏄‍♂️🌊 Te contactaremos pronto.");
+        }
+    </script>
+
+</body>
+</html>
